@@ -4,4 +4,4 @@
 	branch = HEAD
 [submodule "fitdistrBayes"]
 	path = fitdistrBayes
-	url = https://github.com/cran/fitdistrBayes
+	url = https://github.com/ramospedroluiz/fitdistrbayes
