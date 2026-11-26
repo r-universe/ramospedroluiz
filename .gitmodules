@@ -5,3 +5,6 @@
 [submodule "fitdistrBayes"]
 	path = fitdistrBayes
 	url = https://github.com/ramospedroluiz/fitdistrbayes
+[submodule "survlearning"]
+	path = survlearning
+	url = https://github.com/ramospedroluiz/survlearning
